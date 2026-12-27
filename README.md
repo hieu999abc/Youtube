@@ -1,4 +1,4 @@
-# YTB Premium — Đặng Trung Hiếu (`v1.8.5`)
+# YTB Premium — Đặng Trung Hiếu (`v1.8.6`)
 
 > Tiện ích mở rộng Chrome / Edge / Cốc Cốc / Brave (**Manifest V3**) giúp tối ưu trải nghiệm xem **YouTube** (`youtube.com`) và **YouTube Music** (`music.youtube.com`): lọc quảng cáo thuần tầng dữ liệu JSON, **Ambilight Pro** đồng bộ ánh sáng theo từng khung hình video theo thời gian thực, **Background Studio** (Vũ trụ, Thiên nhiên, 4 Mùa & 6 Khung Ngày Lễ), **Focus Mode**, dịch phụ đề tự động và bộ công cụ tiện ích nhanh trong giao diện Popup Glassmorphism 5 chủ đề.
 
@@ -8,7 +8,7 @@
 
 | Phiên bản | Gói cài đặt | Trình duyệt hỗ trợ | Dung lượng |
 | :--- | :--- | :--- | :--- |
-| **v1.8.5** | [**`ytb-premium-release-v1.8.5.zip`**](./ytb-premium-release-v1.8.5.zip) *(nhấn vào file rồi chọn **Download raw file**)* | Chrome, Edge, Cốc Cốc, Brave, Opera (Chromium MV3) | ~218 KB |
+| **v1.8.6** | [**`ytb-premium-release-v1.8.6.zip`**](./ytb-premium-release-v1.8.6.zip) *(nhấn vào file rồi chọn **Download raw file**)* | Chrome, Edge, Cốc Cốc, Brave, Opera (Chromium MV3) | ~221 KB |
 
 > **Lưu ý:** Gói `.zip` đã được đóng gói phẳng (`manifest.json` nằm ngay ở thư mục gốc sau khi giải nén), chỉ chứa bản phát hành tối ưu và hoạt động **100% offline** (không cần thư viện ngoài, không gửi dữ liệu ra máy chủ bên thứ ba).
 
@@ -36,7 +36,7 @@ Hơn **18 chủ đề** độ phân giải vector sắc nét (`1920×1080` SVG) 
 - **4 Mùa sống động**: Mùa Xuân *(hoa đào nở & cánh hoa bay)*, Mùa Hè *(tia nắng vàng & hạt sáng)*, Mùa Thu *(luồng gió & lá phong rơi)*, Mùa Đông *(bông tuyết 6 cánh)*.
 - **6 Khung Ngày Lễ**: Tết Nguyên Đán *(đèn lồng đung đưa & pháo hoa)*, Giáng Sinh *(dây thông, đèn ấm & tuyết rơi)*, Halloween, Valentine, Trung Thu, Tết Thiếu Nhi.
 - **Ảnh nền cá nhân**: tải ảnh riêng từ máy (JPG/PNG/WebP), tự tối ưu dung lượng cục bộ.
-- **Tương thích hoàn hảo cả YouTube Light Mode lẫn Dark Mode**: tự đồng bộ bảng màu chữ/icon sáng nét trên Header, Thanh tìm kiếm & Gợi ý tìm kiếm, Sidebar, Menu Thông báo, Menu Tài khoản, Mô tả, Bình luận, Danh sách phát, Hộp thoại Chia sẻ và Miniplayer. Khi tắt nền về **Mặc định**, giao diện trở về nguyên bản ngay lập tức không cần tải lại trang.
+- **Tương thích hoàn hảo cả YouTube Light Mode lẫn Dark Mode**: tự đồng bộ bảng màu chữ/icon sáng nét trên Header, Thanh tìm kiếm & Gợi ý tìm kiếm, Sidebar, Menu Thông báo, Menu Tài khoản, Mô tả, Bình luận, **Trò chuyện trực tiếp (Live Chat + Tóm tắt cuộc trò chuyện + tin nhắn ghim)**, Danh sách phát, Hộp thoại Chia sẻ và Miniplayer. Khi tắt nền về **Mặc định**, giao diện trở về nguyên bản ngay lập tức không cần tải lại trang.
 
 ### 4. Tập trung, Tiện ích nhanh & Giao diện Popup Glassmorphism
 - **Focus Mode**: công tắc ẩn riêng lẻ phần Bình luận, cột Video đề xuất, kệ Shorts, nút Tạo/Upload, tab Samples (YouTube Music), nút phụ dưới video và tắt xem trước khi rê chuột vào thumbnail.
@@ -53,8 +53,8 @@ Hơn **18 chủ đề** độ phân giải vector sắc nét (`1920×1080` SVG) 
 ## Hướng dẫn cài đặt (Chrome / Edge / Cốc Cốc / Brave)
 
 ### Bước 1: Tải và giải nén
-1. Nhấn vào tệp [**`ytb-premium-release-v1.8.5.zip`**](./ytb-premium-release-v1.8.5.zip) ở danh sách tệp phía trên, sau đó nhấn nút **Download raw file** (biểu tượng mũi tên tải xuống ở góc phải).
-2. Giải nén tệp `.zip` ra một thư mục cố định trên máy (ví dụ: `D:\Extensions\ytb-premium-v1.8.5`).
+1. Nhấn vào tệp [**`ytb-premium-release-v1.8.6.zip`**](./ytb-premium-release-v1.8.6.zip) ở danh sách tệp phía trên, sau đó nhấn nút **Download raw file** (biểu tượng mũi tên tải xuống ở góc phải).
+2. Giải nén tệp `.zip` ra một thư mục cố định trên máy (ví dụ: `D:\Extensions\ytb-premium-v1.8.6`).
    > **Quan trọng:** Không xóa hoặc di chuyển thư mục này sau khi cài, vì trình duyệt đọc trực tiếp tiện ích từ thư mục đó.
 
 ### Bước 2: Nạp tiện ích vào trình duyệt
@@ -74,8 +74,8 @@ Hơn **18 chủ đề** độ phân giải vector sắc nét (`1920×1080` SVG) 
 
 ## Hướng dẫn cập nhật từ phiên bản cũ
 
-1. Vào `chrome://extensions` và nhấn **Xóa (Remove)** ở phiên bản cũ (ví dụ `v1.3.0` – `v1.8.4`).
-2. Giải nén file **`ytb-premium-release-v1.8.5.zip`** vào thư mục mới và chọn **Tải tiện ích đã giải nén (Load unpacked)** như hướng dẫn trên.
+1. Vào `chrome://extensions` và nhấn **Xóa (Remove)** ở phiên bản cũ (ví dụ `v1.3.0` – `v1.8.5`).
+2. Giải nén file **`ytb-premium-release-v1.8.6.zip`** vào thư mục mới và chọn **Tải tiện ích đã giải nén (Load unpacked)** như hướng dẫn trên.
 3. Nhấn **F5** tải lại tất cả các tab YouTube đang mở.
 
 ---
@@ -99,6 +99,7 @@ Hơn **18 chủ đề** độ phân giải vector sắc nét (`1920×1080` SVG) 
 
 ## Nhật ký cập nhật gần đây
 
+- **`v1.8.6`**: Đồng bộ kính tối và độ tương phản chuẩn cho toàn bộ khung **Trò chuyện trực tiếp (Live Chat `iframe#chatframe`)** trên livestream — sửa dứt điểm lỗi chữ tin nhắn trắng trên nền trắng, banner "Chế độ chỉ dành cho người đăng ký", hộp "Tóm tắt cuộc trò chuyện", huy hiệu chủ kênh ghim và thanh nhập chat; tự hoàn nguyên nguyên bản khi tắt nền không cần F5.
 - **`v1.8.5`**: Tắt triệt để thông báo *"Bạn đang gặp sự cố gây gián đoạn?"* (SABR UMP Part 67) qua cờ `ytcfg` mà vẫn giữ nguyên các thông báo hợp lệ của YouTube.
 - **`v1.8.4`**: Đồng bộ tự động bảng token màu tối sống của YouTube khi bật nền tùy chỉnh trên Light Mode (sửa rõ nét 100% Menu Thông báo, Menu Tài khoản, Mô tả, Bình luận, nút Thích, nút Đăng ký, Chia sẻ, Tìm kiếm) và hoàn nguyên nguyên bản tức thì khi tắt nền không cần F5.
 - **`v1.8.3`**: Tinh chỉnh độ tương phản thanh tìm kiếm, hộp gợi ý tìm kiếm (bỏ dải mờ trắng đáy), Header, Sidebar và Miniplayer trên Light Mode.
