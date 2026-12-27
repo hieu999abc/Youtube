@@ -6,9 +6,12 @@
 
 ## Tải xuống bản phát hành mới nhất
 
-| Phiên bản | Gói cài đặt | Trình duyệt hỗ trợ | Dung lượng |
-| :--- | :--- | :--- | :--- |
-| **v1.8.6** | [**`ytb-premium-release-v1.8.6.zip`**](./ytb-premium-release-v1.8.6.zip) *(nhấn vào file rồi chọn **Download raw file**)* | Chrome, Edge, Cốc Cốc, Brave, Opera (Chromium MV3) | ~221 KB |
+| Phiên bản | Tải nhanh (1-click) | Trang phát hành | Trình duyệt hỗ trợ | Dung lượng |
+| :--- | :--- | :--- | :--- | :--- |
+| **v1.8.6** | [**Tải ngay `ytb-premium-release-v1.8.6.zip`**](https://github.com/hieu999abc/Youtube/releases/latest/download/ytb-premium-release-v1.8.6.zip) | [GitHub Release `v1.8.6`](https://github.com/hieu999abc/Youtube/releases/latest) | Chrome, Edge, Cốc Cốc, Brave, Opera (Chromium MV3) | ~214 KB |
+
+- **Tải dự phòng trực tiếp từ kho:** nhấn vào [`ytb-premium-release-v1.8.6.zip`](./ytb-premium-release-v1.8.6.zip) → chọn **Download raw file**.
+- **SHA-256 (`ytb-premium-release-v1.8.6.zip`):** `1912dfce05db267174c1c8f64605ea66cee6e19cd63d6d08891f68475a30525f`
 
 > **Lưu ý:** Gói `.zip` đã được đóng gói phẳng (`manifest.json` nằm ngay ở thư mục gốc sau khi giải nén), chỉ chứa bản phát hành tối ưu và hoạt động **100% offline** (không cần thư viện ngoài, không gửi dữ liệu ra máy chủ bên thứ ba).
 
@@ -53,7 +56,7 @@ Hơn **18 chủ đề** độ phân giải vector sắc nét (`1920×1080` SVG) 
 ## Hướng dẫn cài đặt (Chrome / Edge / Cốc Cốc / Brave)
 
 ### Bước 1: Tải và giải nén
-1. Nhấn vào tệp [**`ytb-premium-release-v1.8.6.zip`**](./ytb-premium-release-v1.8.6.zip) ở danh sách tệp phía trên, sau đó nhấn nút **Download raw file** (biểu tượng mũi tên tải xuống ở góc phải).
+1. Nhấn trực tiếp vào link tải nhanh: [**`ytb-premium-release-v1.8.6.zip`**](https://github.com/hieu999abc/Youtube/releases/latest/download/ytb-premium-release-v1.8.6.zip) để tải ngay về máy *(hoặc mở tệp [`ytb-premium-release-v1.8.6.zip`](./ytb-premium-release-v1.8.6.zip) ở danh sách tệp phía trên rồi nhấn **Download raw file**)*.
 2. Giải nén tệp `.zip` ra một thư mục cố định trên máy (ví dụ: `D:\Extensions\ytb-premium-v1.8.6`).
    > **Quan trọng:** Không xóa hoặc di chuyển thư mục này sau khi cài, vì trình duyệt đọc trực tiếp tiện ích từ thư mục đó.
 
