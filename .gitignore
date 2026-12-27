@@ -1,0 +1,13 @@
+# Chặn tuyệt đối source gốc, bản dev, script build và khóa riêng tư
+ytb-premium-v*/
+ytb-premium-dev-*/
+ytb-premium-release-*/
+ytb-enhance-chrome*/
+youtube/
+scripts/
+node_modules/
+*.pem
+*.crx
+*.log
+.DS_Store
+Thumbs.db
